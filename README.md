@@ -5,7 +5,7 @@
 <pre>
     🔐 Cyber Security student • London
     💻 Python • JavaScript • TypeScript • Azure
-    🛠️ Building Game Journal • Letterboxd for games
+    🛠️ Building SaveStat.es • Letterboxd for games
     🎮 Music • Games • Code
 </pre>
 <br><br>
